@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Futurim - Tech Hub</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+body { font-family: 'Inter', sans-serif; }
+
+.glass {
+  backdrop-filter: blur(25px);
+  background: rgba(255,255,255,0.03);
+}
+
+.gradient-text {
+  background: linear-gradient(90deg,#6366f1,#8b5cf6,#ec4899);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.glow {
+  box-shadow: 0 0 40px rgba(99,102,241,0.3);
+}
+
+</style>
+</head>
+
+<body class="bg-slate-950 text-gray-200">
+
+<!-- NAVBAR -->
+<header class="flex justify-between items-center px-12 py-6 border-b border-white/5">
+  <h1 class="text-2xl font-bold text-white">Futurim - HubTech</h1>
+  <nav class="space-x-8 text-sm text-gray-400">
+    <a href="#" class="hover:text-white">Produtos</a>
+    <a href="#" class="hover:text-white">Plataforma</a>
+    <a href="#" class="hover:text-white">Empresa</a>
+    <a href="#" class="hover:text-white">Contato</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="relative py-40 text-center px-6">
+
+  <div class="absolute inset-0 bg-gradient-to-r from-indigo-600/20 via-purple-600/10 to-pink-600/20 blur-3xl"></div>
+
+  <h2 class="text-6xl md:text-7xl font-extrabold text-white leading-tight relative">
+    Um ecossistema completo de <br>
+    <span class="gradient-text">tecnologia inteligente</span>
+  </h2>
+
+  <p class="mt-8 text-gray-400 max-w-3xl mx-auto text-lg relative">
+    A SystemPro é um hub de soluções digitais criado para empresas que querem
+    automatizar processos, escalar operações e dominar o ambiente digital com eficiência.
+  </p>
+
+  <div class="mt-12 flex justify-center gap-6 relative">
+    <button class="px-10 py-4 bg-indigo-600 rounded-xl hover:bg-indigo-500 glow">
+      Começar agora
+    </button>
+    <button class="px-10 py-4 border border-white/10 rounded-xl hover:bg-white/5">
+      Ver soluções
+    </button>
+  </div>
+
+</section>
+
+<!-- LOGOS / PROVA SOCIAL -->
+<section class="px-10 py-20 text-center border-y border-white/5">
+  <p class="text-gray-500 mb-8">Empresas que confiam</p>
+  <div class="flex justify-center gap-10 opacity-60 text-sm">
+    <span>StartupX</span>
+    <span>DevCorp</span>
+    <span>NextSoft</span>
+    <span>Cloudify</span>
+    <span>ScaleTech</span>
+  </div>
+</section>
+
+<!-- PRODUTOS -->
+<section class="px-12 py-32">
+
+  <h3 class="text-4xl font-bold text-center mb-20">
+    Nossos Produtos
+  </h3>
+
+  <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+    <!-- MeAgendaAÊ -->
+    <div class="glass p-10 rounded-3xl border border-indigo-500/30 hover:scale-105 transition duration-500 glow">
+
+      <span class="text-xs bg-indigo-500/20 px-3 py-1 rounded-full">
+        Destaque
+      </span>
+
+      <h4 class="text-2xl font-bold mt-4 text-white">
+        MeAgendaAÊ
+      </h4>
+
+      <p class="text-gray-400 mt-4">
+        Plataforma de agendamento online inteligente, ideal para profissionais,
+        clínicas e empresas que querem automatizar atendimentos e reduzir faltas.
+      </p>
+
+      <ul class="mt-6 space-y-2 text-sm text-gray-400">
+        <li>✔ Agenda automatizada</li>
+        <li>✔ Notificações inteligentes</li>
+        <li>✔ Gestão completa</li>
+      </ul>
+
+      <button class="mt-8 text-indigo-400 hover:underline">
+        Explorar produto →
+      </button>
+
+    </div>
+
+    <!-- CRM -->
+    <div class="glass p-10 rounded-3xl border border-white/10 hover:scale-105 transition">
+      <h4 class="text-2xl font-bold">CRM Inteligente</h4>
+      <p class="text-gray-400 mt-4">
+        Controle total de leads, vendas e relacionamento com clientes.
+      </p>
+    </div>
+
+    <!-- Finance -->
+    <div class="glass p-10 rounded-3xl border border-white/10 hover:scale-105 transition">
+      <h4 class="text-2xl font-bold">Finance</h4>
+      <p class="text-gray-400 mt-4">
+        Gestão financeira automatizada e inteligente.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- DIFERENCIAIS -->
+<section class="px-12 py-32 bg-slate-900/50">
+
+  <h3 class="text-4xl text-center font-bold mb-20">
+    Diferenciais da Plataforma
+  </h3>
+
+  <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10">
+
+    <div class="glass p-8 rounded-2xl">
+      <h4 class="font-semibold text-lg">Alta Performance</h4>
+      <p class="text-gray-400 text-sm mt-2">
+        Sistemas rápidos e escaláveis.
+      </p>
+    </div>
+
+    <div class="glass p-8 rounded-2xl">
+      <h4 class="font-semibold text-lg">Arquitetura Moderna</h4>
+      <p class="text-gray-400 text-sm mt-2">
+        Base sólida e atual.
+      </p>
+    </div>
+
+    <div class="glass p-8 rounded-2xl">
+      <h4 class="font-semibold text-lg">Escalabilidade</h4>
+      <p class="text-gray-400 text-sm mt-2">
+        Cresça sem limites.
+      </p>
+    </div>
+
+    <div class="glass p-8 rounded-2xl">
+      <h4 class="font-semibold text-lg">Segurança</h4>
+      <p class="text-gray-400 text-sm mt-2">
+        Dados protegidos.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- TIMELINE -->
+<section class="px-12 py-32 text-center">
+
+  <h3 class="text-4xl font-bold mb-16">Nossa Evolução</h3>
+
+  <div class="max-w-4xl mx-auto space-y-10 text-left">
+    <div>
+      <h4 class="font-semibold text-white">2023</h4>
+      <p class="text-gray-400">Início da SystemPro</p>
+    </div>
+    <div>
+      <h4 class="font-semibold text-white">2024</h4>
+      <p class="text-gray-400">Lançamento do MeAgendaAÊ</p>
+    </div>
+    <div>
+      <h4 class="font-semibold text-white">2025</h4>
+      <p class="text-gray-400">Expansão da plataforma</p>
+    </div>
+  </div>
+
+</section>
+
+<!-- CTA FINAL -->
+<section class="text-center py-32 px-6 bg-gradient-to-r from-indigo-600/20 to-purple-600/20">
+
+  <h3 class="text-5xl font-bold mb-6">
+    Pronto para escalar?
+  </h3>
+
+  <p class="text-gray-400 mb-10">
+    Junte-se a empresas que já utilizam a SystemPro
+  </p>
+
+  <button class="px-12 py-5 bg-indigo-600 rounded-xl hover:bg-indigo-500 glow">
+    Criar conta agora
+  </button>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center py-12 border-t border-white/5 text-gray-500 text-sm">
+  © 2026 SystemPro — Todos os direitos reservados
+</footer>
+
+</body>
+</html>
